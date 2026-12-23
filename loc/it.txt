@@ -1,0 +1,42 @@
+{
+	"continental_control_menu": "Continental Control",
+	"continental_control_menu_desc": "Gestisci i tuoi Continental Coins",
+
+	"cc_section_round": "IMPORTI PREDEFINITI",
+	"cc_section_round_desc": "Seleziona rapidamente importi tondi",
+	"cc_round_choice": "Importo",
+	"cc_round_choice_desc": "Seleziona un importo tondo",
+
+	"cc_round_10": "10",
+	"cc_round_20": "20",
+	"cc_round_50": "50",
+	"cc_round_100": "100",
+	"cc_round_200": "200",
+	"cc_round_500": "500",
+	"cc_round_1000": "1.000",
+	"cc_round_2000": "2.000",
+	"cc_round_5000": "5.000",
+	"cc_round_10000": "10.000",
+	"cc_round_20000": "20.000",
+	"cc_round_50000": "50.000",
+
+	"cc_section_custom": "IMPORTO PERSONALIZZATO",
+	"cc_section_custom_desc": "Scegli qualsiasi importo con lo slider",
+	"cc_amount_label": "Importo",
+	"cc_custom_slider_desc": "Scegli qualsiasi importo",
+
+	"cc_section_set": "IMPOSTA I TUOI COINS A UN IMPORTO PERSONALIZZATO",
+	"cc_section_set_desc": "Imposta i tuoi coins esattamente a questo valore",
+	"cc_empty": " ",
+	"cc_set_slider_desc": "Imposta i tuoi coins esattamente a questo numero",
+
+	"cc_reset_zero": "Azzera i tuoi Coins",
+	"cc_reset_zero_desc": "Imposta i tuoi Continental Coins a zero",
+
+	"cc_add_button": "Aggiungi Coins",
+	"cc_add_button_desc": "Aggiunge l'importo selezionato",
+	"cc_remove_button": "Rimuovi Coins",
+	"cc_remove_button_desc": "Rimuove l'importo selezionato",
+	"cc_set_button": "Imposta Importo Esatto",
+	"cc_set_button_desc": "Imposta i tuoi coins esattamente al valore selezionato"
+}

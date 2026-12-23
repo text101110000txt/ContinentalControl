@@ -1,0 +1,42 @@
+{
+	"continental_control_menu": "Continental Control",
+	"continental_control_menu_desc": "Управление Continental Coins",
+
+	"cc_section_round": "ПРЕДУСТАНОВЛЕННЫЕ СУММЫ",
+	"cc_section_round_desc": "Быстрый выбор круглых сумм",
+	"cc_round_choice": "Сумма",
+	"cc_round_choice_desc": "Выберите круглую сумму",
+
+	"cc_round_10": "10",
+	"cc_round_20": "20",
+	"cc_round_50": "50",
+	"cc_round_100": "100",
+	"cc_round_200": "200",
+	"cc_round_500": "500",
+	"cc_round_1000": "1.000",
+	"cc_round_2000": "2.000",
+	"cc_round_5000": "5.000",
+	"cc_round_10000": "10.000",
+	"cc_round_20000": "20.000",
+	"cc_round_50000": "50.000",
+
+	"cc_section_custom": "ПОЛЬЗОВАТЕЛЬСКАЯ СУММА",
+	"cc_section_custom_desc": "Выберите любую сумму с помощью ползунка",
+	"cc_amount_label": "Сумма",
+	"cc_custom_slider_desc": "Выберите любую сумму",
+
+	"cc_section_set": "УСТАНОВИТЬ МОНЕТЫ НА ПОЛЬЗОВАТЕЛЬСКУЮ СУММУ",
+	"cc_section_set_desc": "Установить монеты точно на это значение",
+	"cc_empty": " ",
+	"cc_set_slider_desc": "Установить монеты точно на это число",
+
+	"cc_reset_zero": "Сбросить монеты до нуля",
+	"cc_reset_zero_desc": "Установить Continental Coins на ноль",
+
+	"cc_add_button": "Добавить монеты",
+	"cc_add_button_desc": "Добавляет выбранную сумму",
+	"cc_remove_button": "Убрать монеты",
+	"cc_remove_button_desc": "Убирает выбранную сумму",
+	"cc_set_button": "Установить точную сумму",
+	"cc_set_button_desc": "Устанавливает монеты точно на выбранное значение"
+}

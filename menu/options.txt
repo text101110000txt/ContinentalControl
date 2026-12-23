@@ -1,0 +1,127 @@
+{
+	"menu_id": "continental_control_menu",
+	"parent_menu_id": "blt_options",
+	"title": "continental_control_menu",
+	"description": "continental_control_menu_desc",
+	"items": [
+		{
+			"type": "divider",
+			"size": 16
+		},
+		{
+			"type": "button",
+			"id": "cc_section1",
+			"title": "cc_section_round",
+			"description": "cc_section_round_desc",
+			"callback": "cc_dummy"
+		},
+		{
+			"type": "multiple_choice",
+			"id": "cc_round_choice",
+			"title": "cc_round_choice",
+			"description": "cc_round_choice_desc",
+			"callback": "cc_round_callback",
+			"items": [
+				"cc_round_10", "cc_round_20", "cc_round_50", "cc_round_100",
+				"cc_round_200", "cc_round_500", "cc_round_1000", "cc_round_2000",
+				"cc_round_5000", "cc_round_10000", "cc_round_20000", "cc_round_50000"
+			],
+			"value": "cc_round_index",
+			"default_value": 9
+		},
+		{
+			"type": "button",
+			"id": "cc_add_button",
+			"title": "cc_add_button",
+			"description": "cc_add_button_desc",
+			"callback": "cc_add_callback"
+		},
+		{
+			"type": "button",
+			"id": "cc_remove_button",
+			"title": "cc_remove_button",
+			"description": "cc_remove_button_desc",
+			"callback": "cc_remove_callback"
+		},
+
+		{
+			"type": "divider",
+			"size": 40
+		},
+		{
+			"type": "button",
+			"id": "cc_section2",
+			"title": "cc_section_custom",
+			"description": "cc_section_custom_desc",
+			"callback": "cc_dummy"
+		},
+		{
+			"type": "slider",
+			"id": "cc_custom_slider",
+			"title": "cc_amount_label",
+			"description": "cc_custom_slider_desc",
+			"callback": "cc_custom_callback",
+			"value": "cc_custom",
+			"default_value": 10000,
+			"min": 1,
+			"max": 500000,
+			"step": 1
+		},
+		{
+			"type": "button",
+			"id": "cc_custom_add",
+			"title": "cc_add_button",
+			"description": "cc_add_button_desc",
+			"callback": "cc_custom_add_callback"
+		},
+		{
+			"type": "button",
+			"id": "cc_custom_remove",
+			"title": "cc_remove_button",
+			"description": "cc_remove_button_desc",
+			"callback": "cc_custom_remove_callback"
+		},
+
+		{
+			"type": "divider",
+			"size": 40
+		},
+		{
+			"type": "button",
+			"id": "cc_section3",
+			"title": "cc_section_set",
+			"description": "cc_section_set_desc",
+			"callback": "cc_dummy"
+		},
+		{
+			"type": "slider",
+			"id": "cc_set_slider",
+			"title": "cc_empty",
+			"description": "cc_set_slider_desc",
+			"callback": "cc_set_amount_callback",
+			"value": "cc_set_amount",
+			"default_value": 10000,
+			"min": 0,
+			"max": 1000000,
+			"step": 1
+		},
+		{
+			"type": "button",
+			"id": "cc_set_button",
+			"title": "cc_set_button",
+			"description": "cc_set_button_desc",
+			"callback": "cc_set_callback"
+		},
+		{
+			"type": "divider",
+			"size": 40
+		},
+		{
+			"type": "button",
+			"id": "cc_reset_zero",
+			"title": "cc_reset_zero",
+			"description": "cc_reset_zero_desc",
+			"callback": "cc_reset_zero_callback"
+		}
+	]
+}

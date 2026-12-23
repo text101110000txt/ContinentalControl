@@ -1,0 +1,42 @@
+{
+	"continental_control_menu": "Continental Control",
+	"continental_control_menu_desc": "Verwalte deine Continental Coins",
+
+	"cc_section_round": "VORDEFINIERTE BETRÄGE",
+	"cc_section_round_desc": "Schnell runde Beträge auswählen",
+	"cc_round_choice": "Betrag",
+	"cc_round_choice_desc": "Wähle einen runden Betrag",
+
+	"cc_round_10": "10",
+	"cc_round_20": "20",
+	"cc_round_50": "50",
+	"cc_round_100": "100",
+	"cc_round_200": "200",
+	"cc_round_500": "500",
+	"cc_round_1000": "1.000",
+	"cc_round_2000": "2.000",
+	"cc_round_5000": "5.000",
+	"cc_round_10000": "10.000",
+	"cc_round_20000": "20.000",
+	"cc_round_50000": "50.000",
+
+	"cc_section_custom": "BENUTZERDEFINIERTER BETRAG",
+	"cc_section_custom_desc": "Wähle einen beliebigen Betrag mit dem Schieberegler",
+	"cc_amount_label": "Betrag",
+	"cc_custom_slider_desc": "Wähle einen beliebigen Betrag",
+
+	"cc_section_set": "SETZE DEINE MÜNZEN AUF EINEN BENUTZERDEFINIERTEN BETRAG",
+	"cc_section_set_desc": "Setze deine Münzen genau auf diesen Wert",
+	"cc_empty": " ",
+	"cc_set_slider_desc": "Setze deine Münzen genau auf diese Zahl",
+
+	"cc_reset_zero": "Münzen auf Null zurücksetzen",
+	"cc_reset_zero_desc": "Setze deine Continental Coins auf Null",
+
+	"cc_add_button": "Münzen hinzufügen",
+	"cc_add_button_desc": "Fügt den ausgewählten Betrag hinzu",
+	"cc_remove_button": "Münzen entfernen",
+	"cc_remove_button_desc": "Entfernt den ausgewählten Betrag",
+	"cc_set_button": "Genauen Betrag festlegen",
+	"cc_set_button_desc": "Setzt deine Münzen genau auf den ausgewählten Wert"
+}

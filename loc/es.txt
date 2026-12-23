@@ -1,0 +1,42 @@
+{
+	"continental_control_menu": "Continental Control",
+	"continental_control_menu_desc": "Administra tus Continental Coins",
+
+	"cc_section_round": "CANTIDADES PREDEFINIDAS",
+	"cc_section_round_desc": "Selecciona rápidamente cantidades redondas",
+	"cc_round_choice": "Cantidad",
+	"cc_round_choice_desc": "Selecciona una cantidad redonda",
+
+	"cc_round_10": "10",
+	"cc_round_20": "20",
+	"cc_round_50": "50",
+	"cc_round_100": "100",
+	"cc_round_200": "200",
+	"cc_round_500": "500",
+	"cc_round_1000": "1.000",
+	"cc_round_2000": "2.000",
+	"cc_round_5000": "5.000",
+	"cc_round_10000": "10.000",
+	"cc_round_20000": "20.000",
+	"cc_round_50000": "50.000",
+
+	"cc_section_custom": "CANTIDAD PERSONALIZADA",
+	"cc_section_custom_desc": "Elige cualquier cantidad con el control deslizante",
+	"cc_amount_label": "Cantidad",
+	"cc_custom_slider_desc": "Elige cualquier cantidad",
+
+	"cc_section_set": "ESTABLECE TUS MONEDAS A UNA CANTIDAD PERSONALIZADA",
+	"cc_section_set_desc": "Establece tus monedas exactamente a este valor",
+	"cc_empty": " ",
+	"cc_set_slider_desc": "Establece tus monedas exactamente a este número",
+
+	"cc_reset_zero": "Restablecer tus monedas a cero",
+	"cc_reset_zero_desc": "Establece tus Continental Coins a cero",
+
+	"cc_add_button": "Añadir Monedas",
+	"cc_add_button_desc": "Añade la cantidad seleccionada",
+	"cc_remove_button": "Quitar Monedas",
+	"cc_remove_button_desc": "Quita la cantidad seleccionada",
+	"cc_set_button": "Establecer Cantidad Exacta",
+	"cc_set_button_desc": "Establece tus monedas exactamente al valor seleccionado"
+}

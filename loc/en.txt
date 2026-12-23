@@ -1,0 +1,42 @@
+{
+	"continental_control_menu": "Continental Control",
+	"continental_control_menu_desc": "Manage your Continental Coins",
+
+	"cc_section_round": "SET AMOUNTS YOU CAN CHOOSE FROM",
+	"cc_section_round_desc": "Quick select round amounts",
+	"cc_round_choice": "Amount",
+	"cc_round_choice_desc": "Select a round amount",
+
+	"cc_round_10": "10",
+	"cc_round_20": "20",
+	"cc_round_50": "50",
+	"cc_round_100": "100",
+	"cc_round_200": "200",
+	"cc_round_500": "500",
+	"cc_round_1000": "1.000",
+	"cc_round_2000": "2.000",
+	"cc_round_5000": "5.000",
+	"cc_round_10000": "10.000",
+	"cc_round_20000": "20.000",
+	"cc_round_50000": "50.000",
+
+	"cc_section_custom": "CUSTOM AMOUNT YOU CAN CHOOSE FROM",
+	"cc_section_custom_desc": "Choose any amount with the slider",
+	"cc_amount_label": "Amount",
+	"cc_custom_slider_desc": "Choose any amount",
+
+        "cc_section_set": "SET YOUR COINS TO A CUSTOM AMOUNT",
+	"cc_section_set_desc": "Set your total coins to this value",
+	"cc_empty": " ",
+	"cc_set_slider_desc": "Set your coins exactly to this number",
+
+	"cc_reset_zero": "Reset Your Coins To Zero",
+	"cc_reset_zero_desc": "Set your Continental Coins to zero",
+
+	"cc_add_button": "Add Coins",
+	"cc_add_button_desc": "Add the selected amount",
+	"cc_remove_button": "Remove Coins",
+	"cc_remove_button_desc": "Remove the selected amount",
+	"cc_set_button": "Set Exact Amount",
+	"cc_set_button_desc": "Set your coins exactly to the selected value"
+}

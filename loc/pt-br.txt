@@ -1,0 +1,42 @@
+{
+	"continental_control_menu": "Continental Control",
+	"continental_control_menu_desc": "Gerencie suas Continental Coins",
+
+	"cc_section_round": "VALORES PREDEFINIDOS",
+	"cc_section_round_desc": "Selecione rapidamente valores redondos",
+	"cc_round_choice": "Valor",
+	"cc_round_choice_desc": "Selecione um valor redondo",
+
+	"cc_round_10": "10",
+	"cc_round_20": "20",
+	"cc_round_50": "50",
+	"cc_round_100": "100",
+	"cc_round_200": "200",
+	"cc_round_500": "500",
+	"cc_round_1000": "1.000",
+	"cc_round_2000": "2.000",
+	"cc_round_5000": "5.000",
+	"cc_round_10000": "10.000",
+	"cc_round_20000": "20.000",
+	"cc_round_50000": "50.000",
+
+	"cc_section_custom": "VALOR PERSONALIZADO",
+	"cc_section_custom_desc": "Escolha qualquer valor com o controle deslizante",
+	"cc_amount_label": "Valor",
+	"cc_custom_slider_desc": "Escolha qualquer valor",
+
+	"cc_section_set": "DEFINIR SUAS MOEDAS PARA UM VALOR PERSONALIZADO",
+	"cc_section_set_desc": "Defina suas moedas exatamente para este valor",
+	"cc_empty": " ",
+	"cc_set_slider_desc": "Defina suas moedas exatamente para este número",
+
+	"cc_reset_zero": "Redefinir suas moedas para zero",
+	"cc_reset_zero_desc": "Define suas Continental Coins para zero",
+
+	"cc_add_button": "Adicionar Moedas",
+	"cc_add_button_desc": "Adiciona o valor selecionado",
+	"cc_remove_button": "Remover Moedas",
+	"cc_remove_button_desc": "Remove o valor selecionado",
+	"cc_set_button": "Definir Valor Exato",
+	"cc_set_button_desc": "Define suas moedas exatamente para o valor selecionado"
+}

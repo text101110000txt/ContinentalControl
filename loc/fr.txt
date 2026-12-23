@@ -1,0 +1,42 @@
+{
+	"continental_control_menu": "Continental Control",
+	"continental_control_menu_desc": "Gérez vos Continental Coins",
+
+	"cc_section_round": "MONTANTS PRÉDÉFINIS",
+	"cc_section_round_desc": "Sélectionnez rapidement des montants ronds",
+	"cc_round_choice": "Montant",
+	"cc_round_choice_desc": "Sélectionnez un montant rond",
+
+	"cc_round_10": "10",
+	"cc_round_20": "20",
+	"cc_round_50": "50",
+	"cc_round_100": "100",
+	"cc_round_200": "200",
+	"cc_round_500": "500",
+	"cc_round_1000": "1 000",
+	"cc_round_2000": "2 000",
+	"cc_round_5000": "5 000",
+	"cc_round_10000": "10 000",
+	"cc_round_20000": "20 000",
+	"cc_round_50000": "50 000",
+
+	"cc_section_custom": "MONTANT PERSONNALISÉ",
+	"cc_section_custom_desc": "Choisissez n'importe quel montant avec le curseur",
+	"cc_amount_label": "Montant",
+	"cc_custom_slider_desc": "Choisissez n'importe quel montant",
+
+	"cc_section_set": "DÉFINIR VOS PIÈCES À UN MONTANT PERSONNALISÉ",
+	"cc_section_set_desc": "Définissez vos pièces exactement à cette valeur",
+	"cc_empty": " ",
+	"cc_set_slider_desc": "Définissez vos pièces exactement à ce nombre",
+
+	"cc_reset_zero": "Réinitialiser vos pièces à zéro",
+	"cc_reset_zero_desc": "Définissez vos Continental Coins à zéro",
+
+	"cc_add_button": "Ajouter des Pièces",
+	"cc_add_button_desc": "Ajoute le montant sélectionné",
+	"cc_remove_button": "Retirer des Pièces",
+	"cc_remove_button_desc": "Retire le montant sélectionné",
+	"cc_set_button": "Définir le Montant Exact",
+	"cc_set_button_desc": "Définit vos pièces exactement à la valeur sélectionnée"
+}
