@@ -1,8 +1,8 @@
 {
 	"name": "ContinentalControl",
 	"description": "Add, remove or set Continental Coins with a custom amount",
-	"author": "You",
-	"version": "2.1",
+	"author": "Dojoji",
+	"version": "1.0",
 	"blt_version": 2,
 	"hooks": [
 		{
